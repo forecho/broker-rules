@@ -5,17 +5,6 @@
 
 > 券商规则初始来自 [Arthur-vx/broker-rules](https://github.com/Arthur-vx/broker-rules)，银行规则来自 [yeahwu/Rules-For-Quantumult-X](https://github.com/yeahwu/Rules-For-Quantumult-X/blob/main/Rules/Services/Bank.list)，工程实现参考 [SukkaW/Surge](https://github.com/SukkaW/Surge)。
 
-## 赞助
-
-<table>
-<tbody>
-<tr>
-<td width="180"><a href="https://vip.dd8008.com/"><img src="./assets/duoduoyun.png" alt="朵朵云加速" width="150"></a></td>
-<td>感谢 <a href="https://vip.dd8008.com/">朵朵云加速</a> 对本项目的赞助！朵朵云加速是一家主打<b>快速稳定</b>的机场，港美节点稳定，配合本规则集把券商流量固定到香港 / 新加坡，不用担心出口地区漂移。 👉 <a href="https://vip.dd8008.com/">https://vip.dd8008.com/</a></td>
-</tr>
-</tbody>
-</table>
-
 ## 怎么用
 
 `rule/` 下的文件由脚本自动生成，直接订阅下面对应平台的链接即可。
