@@ -1,11 +1,11 @@
 # NAME: Broker
 # AUTHOR: forecho
 # REPO: https://github.com/forecho/broker-rules
-# UPDATED: 2026-09-22
-# DOMAIN-SUFFIX: 94
+# UPDATED: 2026-12-14
+# DOMAIN-SUFFIX: 105
 # DOMAIN: 22
-# IP-CIDR: 63
-# TOTAL: 179
+# IP-CIDR: 64
+# TOTAL: 191
 payload:
   - DOMAIN-SUFFIX,9oju31.launches.appsflyersdk.com
   - DOMAIN-SUFFIX,sgqt0j.launches.appsflyersdk.com
@@ -79,6 +79,17 @@ payload:
   - DOMAIN-SUFFIX,schwab.com.cn
   - DOMAIN-SUFFIX,schwab.com.hk
   - DOMAIN-SUFFIX,schwab.co.uk
+  - DOMAIN-SUFFIX,schwabapi.com
+  - DOMAIN-SUFFIX,schwabcdn.com
+  - DOMAIN-SUFFIX,schwabbank.com
+  - DOMAIN-SUFFIX,schwabinstitutional.com
+  - DOMAIN-SUFFIX,schwabmoneywise.com
+  - DOMAIN-SUFFIX,schwabassetmanagement.com
+  - DOMAIN-SUFFIX,schwabfunds.com
+  - DOMAIN-SUFFIX,schwabrt.com
+  - DOMAIN-SUFFIX,aboutschwab.com
+  - DOMAIN-SUFFIX,thinkorswim.com
+  - DOMAIN-SUFFIX,tdameritrade.com
   - DOMAIN-SUFFIX,snowballsecurities.com
   - DOMAIN-SUFFIX,snowball-x.com
   - DOMAIN-SUFFIX,snowballfinance.com
@@ -186,3 +197,4 @@ payload:
   - IP-CIDR,43.132.106.8/32,no-resolve
   - IP-CIDR,43.132.138.67/32,no-resolve
   - IP-CIDR,1.15.158.0/24,no-resolve
+  - IP-CIDR,162.93.0.0/16,no-resolve

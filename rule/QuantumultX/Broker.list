@@ -1,11 +1,11 @@
 # NAME: Broker
 # AUTHOR: forecho
 # REPO: https://github.com/forecho/broker-rules
-# UPDATED: 2026-09-22
-# HOST-SUFFIX: 94
+# UPDATED: 2026-12-14
+# HOST-SUFFIX: 105
 # HOST: 22
-# IP-CIDR: 63
-# TOTAL: 179
+# IP-CIDR: 64
+# TOTAL: 191
 HOST-SUFFIX,9oju31.launches.appsflyersdk.com,Broker
 HOST-SUFFIX,sgqt0j.launches.appsflyersdk.com,Broker
 HOST-SUFFIX,shortconn.im.qcloud.com,Broker
@@ -78,6 +78,17 @@ HOST-SUFFIX,schwab.com,Broker
 HOST-SUFFIX,schwab.com.cn,Broker
 HOST-SUFFIX,schwab.com.hk,Broker
 HOST-SUFFIX,schwab.co.uk,Broker
+HOST-SUFFIX,schwabapi.com,Broker
+HOST-SUFFIX,schwabcdn.com,Broker
+HOST-SUFFIX,schwabbank.com,Broker
+HOST-SUFFIX,schwabinstitutional.com,Broker
+HOST-SUFFIX,schwabmoneywise.com,Broker
+HOST-SUFFIX,schwabassetmanagement.com,Broker
+HOST-SUFFIX,schwabfunds.com,Broker
+HOST-SUFFIX,schwabrt.com,Broker
+HOST-SUFFIX,aboutschwab.com,Broker
+HOST-SUFFIX,thinkorswim.com,Broker
+HOST-SUFFIX,tdameritrade.com,Broker
 HOST-SUFFIX,snowballsecurities.com,Broker
 HOST-SUFFIX,snowball-x.com,Broker
 HOST-SUFFIX,snowballfinance.com,Broker
@@ -185,3 +196,4 @@ IP-CIDR,43.132.106.6/32,Broker,no-resolve
 IP-CIDR,43.132.106.8/32,Broker,no-resolve
 IP-CIDR,43.132.138.67/32,Broker,no-resolve
 IP-CIDR,1.15.158.0/24,Broker,no-resolve
+IP-CIDR,162.93.0.0/16,Broker,no-resolve
